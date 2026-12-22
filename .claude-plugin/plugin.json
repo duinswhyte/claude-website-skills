@@ -1,0 +1,19 @@
+{
+  "name": "editorial-web-skills",
+  "description": "Claude Skills bundle for high-craft editorial, brand, and portfolio websites focused on typography, layout originality, and choreographed motion.",
+  "version": "1.0.0",
+  "author": { "name": "duinswhyte" },
+  "homepage": "https://github.com/duinswhyte/claude-website-skills",
+  "repository": "https://github.com/duinswhyte/claude-website-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "claude-skills",
+    "web-design",
+    "editorial-design",
+    "typography",
+    "motion-design",
+    "portfolio",
+    "frontend"
+  ]
+}

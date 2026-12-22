@@ -1,0 +1,20 @@
+{
+  "name": "editorial-web",
+  "owner": { "name": "duinswhyte" },
+  "description": "High-craft website skills for Claude: creative direction, typography, editorial copy, layout originality, motion choreography, frontend build, and craft QA.",
+  "plugins": [
+    {
+      "name": "editorial-web-skills",
+      "source": "./",
+      "description": "Five composable Claude Skills for building editorial, brand, and portfolio websites with distinctive typography, spatial layout, and smooth motion.",
+      "category": "web-development",
+      "keywords": [
+        "agent-skills",
+        "editorial-design",
+        "typography",
+        "motion",
+        "web-development"
+      ]
+    }
+  ]
+}
